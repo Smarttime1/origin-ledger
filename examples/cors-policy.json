@@ -1,0 +1,10 @@
+{
+  "headers": {
+    "Access-Control-Allow-Origin": "https://partner.example",
+    "Access-Control-Allow-Credentials": "true",
+    "Vary": "Origin"
+  },
+  "allowed_origins": [
+    "https://app.example"
+  ]
+}
